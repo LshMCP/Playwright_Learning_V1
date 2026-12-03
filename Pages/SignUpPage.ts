@@ -1,0 +1,1 @@
+//use wipe code (using LLM generate code) solution to create page object class using AI
